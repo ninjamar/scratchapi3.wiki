@@ -1,4 +1,4 @@
-```
+```python
 #run 'pip install scratchapi3'
 #in code
 import scratchapi3
